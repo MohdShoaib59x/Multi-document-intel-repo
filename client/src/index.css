@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "IBM Plex Serif", ui-serif, Georgia, serif;
+  --color-ink: #0f1c24;
+  --color-ink-muted: #3d5360;
+  --color-paper: #f3f6f4;
+  --color-panel: #ffffff;
+  --color-line: #d5dde2;
+  --color-accent: #0d6e6e;
+  --color-accent-soft: #d8efef;
+  --color-warn: #9a5b00;
+  --color-danger: #9b2c2c;
+  --color-fact: #1b5e3b;
+  --color-inference: #5b3d8a;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  background:
+    radial-gradient(1200px 600px at 10% -10%, #dceeea 0%, transparent 55%),
+    radial-gradient(900px 500px at 100% 0%, #e8eef2 0%, transparent 50%),
+    linear-gradient(180deg, #eef3f1 0%, var(--color-paper) 40%, #e9eef1 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #b7c4cb;
+  border-radius: 999px;
+}
