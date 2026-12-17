@@ -1,0 +1,14 @@
+metric,period,amount_usd,notes
+Company,FY2024,Acme Rivet Technologies Pvt. Ltd.,Entity name for reconciliation
+Annual Revenue,FY2024,18400000,Management accounts
+EBITDA,FY2024,2100000,Management accounts
+Total Assets,31-Dec-2024,12800000,Balance sheet
+Total Liabilities,31-Dec-2024,5600000,Balance sheet
+Cash on Hand,31-Dec-2024,1050000,Bank + cash equivalents
+Accounts Receivable,31-Dec-2024,3200000,Trade receivables
+Inventory,31-Dec-2024,4100000,Raw + WIP + finished
+Requested Facility,Proposed,2500000,Working capital revolver
+Interest Rate Cap,Proposed,9.5%,Synthetic term sheet note
+Reporting Currency,FY2024,USD,Functional reporting currency
+Contact Email,FY2024,finance.ops@acme-rivet.example,Treasury contact
+Prepared Date,03-Feb-2025,,Package date

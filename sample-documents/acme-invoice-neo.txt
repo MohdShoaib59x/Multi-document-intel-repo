@@ -1,0 +1,47 @@
+SYNTHETIC DATA — FOR DEMO ONLY
+COMMERCIAL INVOICE
+==================
+
+Invoice Number: INV-2025-01488
+Invoice Date: 15-Jan-2025
+Due Date: 01-Mar-2025
+
+Seller:
+Acme Rivet Technologies Pvt. Ltd.
+42 Industrial Estate, Sector 7, Pune, MH 411001
+Email: ar@acme-rivet.example
+Tax ID (synthetic): GSTIN-27AAAAA0000A1Z5
+
+Buyer:
+NeoMotors Assembly Co.
+Attn: Accounts Payable
+Email: ap@neomotors.example
+
+Purchase Order: PO-NEO-88412
+Agreement Reference: MSA-ACME-NEO-2024-17
+
+Line Items:
+SKU            Description                         Qty    Unit Price   Amount (USD)
+RV-M8-SS       Stainless rivet M8                  50000  0.42         21,000.00
+RV-M6-AL       Aluminum rivet M6                   80000  0.18         14,400.00
+KIT-OEM-12     OEM fastener kit 12mm               1200   18.50        22,200.00
+
+Subtotal:                                          USD 57,600.00
+Freight:                                           USD 1,200.00
+Tax (synthetic):                                   USD 0.00
+Total Due:                                         USD 58,800.00
+
+Payment Instructions:
+Wire to: First Demo Bank, Account 0011223344 (synthetic)
+Currency: USD
+Reference: INV-2025-01488
+
+Notes:
+- Payment terms Net 45 per MSA-ACME-NEO-2024-17.
+- This invoice total (USD 58,800) is unrelated to the facility request amount
+  of USD 2,500,000 in the company profile; both are synthetic figures for
+  cross-document comparison testing.
+- Contact for disputes: finance.ops@acme-rivet.example
+
+Prepared by: Billing Desk
+Prepared Date: 15-Jan-2025

@@ -1,0 +1,45 @@
+SYNTHETIC DATA — FOR DEMO ONLY
+Company Profile / Application Summary
+=====================================
+
+Company: Acme Rivet Technologies Pvt. Ltd.
+Legal Name: Acme Rivet Technologies Private Limited
+Applicant ID: APP-2024-88421
+Entity Type: Private Limited Company
+Incorporation Date: 14-Mar-2018
+Registered Address: 42 Industrial Estate, Sector 7, Pune, MH 411001, India
+Contact Email: finance.ops@acme-rivet.example
+Phone: +91-20-5555-0199
+
+Primary Contact: Priya Sharma, CFO
+Authorized Signatory: Rohan Mehta, Managing Director
+
+Business Description:
+Acme Rivet Technologies manufactures specialty fasteners and precision rivets
+for automotive and light-industrial OEMs. The company operates two plants and
+sells primarily under multi-year supply agreements.
+
+Requested Facility (synthetic):
+Facility Type: Working Capital Revolving Credit
+Requested Amount: USD 2,500,000
+Currency: USD
+Proposed Tenor: 12 months
+Purpose: Inventory build and receivables financing for FY2025 expansion
+
+Key Self-Reported Figures (as of 31-Dec-2024):
+Annual Revenue: USD 18,400,000
+EBITDA: USD 2,100,000
+Total Assets: USD 12,800,000
+Total Liabilities: USD 5,600,000
+Cash on Hand: USD 1,050,000
+
+Declarations:
+- No material litigation disclosed in this application package.
+- Related-party sales are stated at less than 5% of revenue.
+- The financial summary CSV accompanying this application is prepared on a
+  management-accounts basis (unaudited).
+
+Document control:
+Prepared by: Finance Operations
+Prepared Date: 03-Feb-2025
+Version: 1.2 (synthetic)

@@ -1,0 +1,49 @@
+SYNTHETIC DATA — FOR DEMO ONLY
+MASTER SUPPLY AGREEMENT (EXCERPT)
+=================================
+
+Agreement ID: MSA-ACME-NEO-2024-17
+Effective Date: 01-Jun-2024
+Expiry Date: 31-May-2026
+
+Parties:
+Seller / Supplier: Acme Rivet Technologies Private Limited
+Buyer / Customer: NeoMotors Assembly Co.
+
+Registered Address (Supplier): 42 Industrial Estate, Sector 7, Pune, MH 411001
+
+Commercial Terms (synthetic):
+Minimum Annual Purchase Commitment: USD 4,800,000
+Unit Price Schedule: per Annex A (not attached in this excerpt)
+Payment Terms: Net 45 days from invoice date
+Late Payment Interest: 1.5% per month on overdue balances
+Currency: USD
+Governing Law: Laws of India
+
+Obligations:
+1. Supplier shall maintain quality certifications ISO 9001 and IATF 16949
+   throughout the term.
+2. Supplier shall notify Buyer within 5 business days of any material change
+   in ownership or control.
+3. Buyer shall provide rolling 90-day forecasts each calendar quarter.
+4. Either party may terminate for material breach uncured for 30 days after
+   written notice.
+
+Insurance & Liability (excerpt):
+- Supplier shall maintain product liability insurance of at least USD 5,000,000.
+- Aggregate liability under this agreement shall not exceed USD 2,000,000 per
+  contract year, except for fraud or willful misconduct.
+
+Notices:
+Supplier Email: contracts@acme-rivet.example
+Buyer Email: procurement@neomotors.example
+
+Authorized Signatory (Supplier): Rohan Mehta, Managing Director
+Signed Date: 28-May-2024
+
+NOTE (intentional synthetic discrepancy for demo):
+This agreement references product liability insurance of USD 5,000,000 and an
+aggregate liability cap of USD 2,000,000, while the accompanying invoice /
+facility materials elsewhere reference different monetary figures and a
+working-capital request of USD 2,500,000. Use these differences to exercise
+discrepancy detection.
